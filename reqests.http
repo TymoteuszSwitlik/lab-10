@@ -1,0 +1,2 @@
+### Szukaj danych pogodowych
+GET http://localhost:8080/api/weather/search/findByDateTimeGreaterThanEqualAndLocation?dateTime=2024-01-01T00:00:00&location=http://localhost:8080/api/locations/2&page=0&size=5
